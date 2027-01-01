@@ -2,7 +2,7 @@
 
 Переименуйте дверь в наковальне, поставьте её и нажмите ПКМ по любой половине. При первом переходе появится новый мир с обычным рельефом Minecraft, своим сидом и границей **10 000 × 10 000 блоков**. Рядом с местом прибытия появится такая же дверь для возвращения.
 
-**[Скачать Whorld 1.0.0 для NeoForge и Minecraft Java 1.21.1](releases/whorld-neoforge-1.21.1-1.0.0.jar)**
+**[Скачать Whorld 1.0.0 для NeoForge и Minecraft Java 1.21.1](https://github.com/skrepka56/whorld/raw/refs/heads/main/releases/whorld-neoforge-1.21.1-1.0.0.jar)**
 
 ## Установка
 
@@ -44,8 +44,8 @@
 
 | Задача | Windows PowerShell | Linux / macOS |
 | --- | --- | --- |
-| JAR и модульные тесты | `.\gradlew.bat build` | `./gradlew build` |
-| Серверный GameTest | `.\gradlew.bat -PgameTests runGameTestServer` | `./gradlew -PgameTests runGameTestServer` |
+| JAR и модульные тесты | `.\gradlew.bat build` | `sh gradlew build` |
+| Серверный GameTest | `.\gradlew.bat -PgameTests runGameTestServer` | `sh gradlew -PgameTests runGameTestServer` |
 
 Результат сборки находится в `build/libs/`. Тестовые классы и площадка для GameTest не входят в игровой JAR. Для тестов используется отдельное рабочее сохранение в `run/`.
 
