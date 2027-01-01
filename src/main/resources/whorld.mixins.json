@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.skrepka56.whorld.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ServerAccess", "SeedMixin", "DoorMixin", "RemoveMixin", "LoginMixin", "RespawnMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
